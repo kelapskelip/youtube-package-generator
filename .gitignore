@@ -1,0 +1,25 @@
+# Go
+youtube-package-generator
+youtube-package-generator.exe
+*.exe
+*.test
+*.out
+
+# Generated packages and media
+youtube-package/
+upload-package/
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+out/
+output/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
